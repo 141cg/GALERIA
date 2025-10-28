@@ -1,0 +1,32 @@
+.titulo{
+    text-align: center;
+}.galeria{
+    width: 90%;
+    height: auto;
+    padding: 10px;
+    margin: 0 auto;
+    background-color: aqua ;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+
+}.galeria img{
+    width: 300px;
+    height: 250px;
+}
+@media (max-width:560px){
+    .galeria{
+        background-color: brown;
+    }
+}
+@media(min-width:561px)and(max-width:1081px){
+    .galeria{
+        background-color: blueviolet;
+
+    }
+}
+@media(min-width:1081px)and(max-width:1300px){
+    .galeria{
+        background-color: bisque;
+    }
+}
